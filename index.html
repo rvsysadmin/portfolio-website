@@ -2,40 +2,120 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>My Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rahul Portfolio</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0f172a;
+      color: white;
+    }
+
+    header {
+      text-align: center;
+      padding: 60px 20px;
+      background: #111827;
+    }
+
+    header h1 {
+      font-size: 40px;
+      margin: 0;
+    }
+
+    header p {
+      color: #94a3b8;
+    }
+
+    section {
+      max-width: 900px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+
+    h2 {
+      border-left: 4px solid #38bdf8;
+      padding-left: 10px;
+    }
+
+    .card {
+      background: #1e293b;
+      padding: 20px;
+      margin: 10px 0;
+      border-radius: 10px;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    ul li {
+      background: #334155;
+      margin: 5px 0;
+      padding: 10px;
+      border-radius: 6px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: #94a3b8;
+    }
+
+    a {
+      color: #38bdf8;
+      text-decoration: none;
+    }
+  </style>
 </head>
-<body style="font-family: Arial; margin: 40px;">
 
-  <h1>👋 Hi, I'm Rahul</h1>
-  <h3>Web Developer (Beginner)</h3>
+<body>
 
-  <hr>
+  <header>
+    <h1>👋 Hi, I'm Rahul</h1>
+    <p>Web Developer | Learner | Builder</p>
+  </header>
 
-  <h2>About Me</h2>
-  <p>
-    I am learning Web Development and building projects using HTML, CSS, JavaScript and GitHub.
-  </p>
+  <section>
+    <h2>About Me</h2>
+    <div class="card">
+      I am learning Full Stack Web Development and building real projects using HTML, CSS, JavaScript and GitHub.
+    </div>
+  </section>
 
-  <h2>Skills</h2>
-  <ul>
-    <li>HTML</li>
-    <li>CSS (basic)</li>
-    <li>JavaScript (learning)</li>
-    <li>Git & GitHub</li>
-  </ul>
+  <section>
+    <h2>Skills</h2>
+    <div class="card">
+      <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript (Learning)</li>
+        <li>Git & GitHub</li>
+      </ul>
+    </div>
+  </section>
 
-  <h2>Projects</h2>
-  <ul>
-    <li>Portfolio Website (this one)</li>
-    <li>More coming soon...</li>
-  </ul>
+  <section>
+    <h2>Projects</h2>
+    <div class="card">
+      <p>📌 Portfolio Website</p>
+      <p>📌 More projects coming soon...</p>
+    </div>
+  </section>
 
-  <h2>Contact</h2>
-  <p>Email: yourmail@example.com</p>
+  <section>
+    <h2>Contact</h2>
+    <div class="card">
+      Email: yourmail@example.com <br>
+      GitHub: <a href="https://github.com/">My Profile</a>
+    </div>
+  </section>
 
-  <hr>
-
-  <p>🚀 Built with GitHub Pages</p>
+  <footer>
+    🚀 Built with GitHub Pages
+  </footer>
 
 </body>
 </html>
